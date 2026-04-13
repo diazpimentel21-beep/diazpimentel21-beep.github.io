@@ -1,0 +1,251 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Constantia, Georgia, serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#eeeeee;
+}
+
+
+.contenedor{
+width:900px;
+margin:40px auto;
+background:#fff;
+padding-top:90px;
+padding-bottom:90px;
+overflow:hidden;
+}
+
+
+header{
+background:#b52824;
+color:#fff;
+padding:25px 40px;
+position:fixed;
+top:0;
+left:0;
+right:0;
+margin:auto;
+width:900px;
+z-index:1000;
+}
+
+header h1{
+font-size:28px;
+}
+
+header p{
+font-size:12px;
+letter-spacing:2px;
+margin-top:3px;
+}
+
+
+.menu{
+position:absolute;
+right:40px;
+top:35px;
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+.menu a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+transition:0.3s;
+position:relative;
+}
+
+.menu a:hover{
+color:#ffd6d6;
+transform:translateY(-2px);
+}
+
+.menu a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-5px;
+width:0;
+height:2px;
+background:#fff;
+transition:0.3s;
+}
+
+.menu a:hover::after{
+width:100%;
+}
+
+
+
+
+.zonaRoja{
+height:180px;
+background:#b52824;
+}
+
+
+.about{
+background:linear-gradient(135deg, #8B1E1E, #b52824);
+padding:80px 50px;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+overflow:hidden;
+}
+
+
+.about::before{
+content:"";
+position:absolute;
+top:-100px;
+left:-100px;
+width:250px;
+height:250px;
+background:rgba(255,255,255,0.05);
+border-radius:50%;
+animation:float 6s ease-in-out infinite;
+}
+
+.about::after{
+content:"";
+position:absolute;
+bottom:-80px;
+right:-80px;
+width:220px;
+height:220px;
+background:rgba(255,255,255,0.04);
+border-radius:50%;
+animation:float 8s ease-in-out infinite;
+}
+
+.contenido-info{
+max-width:760px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(6px);
+padding:45px;
+border-radius:20px;
+box-shadow:0 12px 30px rgba(0,0,0,0.3);
+color:#fff;
+position:relative;
+z-index:2;
+animation:fadeUp 1.2s ease;
+}
+
+.contenido-info h2{
+font-size:38px;
+text-align:center;
+margin-bottom:25px;
+letter-spacing:2px;
+color:#fff5e6;
+font-family:'Georgia', serif;
+}
+
+.contenido-info p{
+font-size:17px;
+line-height:1.9;
+margin-bottom:20px;
+text-align:justify;
+animation:fadeText 1.4s ease;
+}
+
+
+.btn-regresar{
+display:inline-block;
+margin-top:25px;
+padding:14px 28px;
+background:#fff;
+color:#8B1E1E;
+text-decoration:none;
+font-size:15px;
+font-weight:bold;
+border-radius:10px;
+transition:0.4s;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn-regresar:hover{
+background:#000;
+color:#fff;
+transform:translateY(-5px) scale(1.05);
+}
+
+
+.faq{
+height:180px;
+background:#eeeeee;
+}
+
+
+footer{
+position:fixed;
+bottom:0;
+left:0;
+right:0;
+margin:auto;
+width:900px;
+background:#fff;
+padding:25px 40px;
+font-size:12px;
+z-index:1000;
+}
+
+.pie1{
+position:absolute;
+left:40px;
+}
+
+.pie2{
+position:absolute;
+left:350px;
+text-align:center;
+}
+
+.pie3{
+position:absolute;
+right:40px;
+text-align:right;
+}
+
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes fadeText{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(20px);
+}
+}
